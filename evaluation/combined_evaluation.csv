@@ -1,0 +1,6 @@
+Query,Relevant Products,Baseline Precision@5,Filtered Precision@5,Baseline Recall@5,Filtered Recall@5,Baseline RR,Filtered RR
+Similar handbag in black,9,0.4,1.0,0.2222222222222222,0.5555555555555556,1.0,1.0
+Similar T-shirt in white,18,0.4,1.0,0.1111111111111111,0.2777777777777778,1.0,1.0
+Similar kurta in pink,4,0.4,0.8,0.5,1.0,0.5,1.0
+Similar casual shoes in black,25,0.2,1.0,0.04,0.2,0.25,1.0
+Similar watch in silver,3,0.0,0.6,0.0,1.0,0.0,1.0

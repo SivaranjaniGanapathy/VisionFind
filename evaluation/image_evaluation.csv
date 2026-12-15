@@ -1,0 +1,16 @@
+Reference ID,Reference Product,Article Type,Relevant Products,Precision@5,Recall@5,Reciprocal Rank,Latency (ms)
+5888,Puma Men's 3 Black T-shirt,Tshirts,124,1.0,0.04032258064516129,1.0,1.5217389991448727
+24499,Mother Earth Women Green Printed Kurta,Kurtas,35,0.8,0.11428571428571428,1.0,1.3521110004148795
+56642,Mumbai Slang Women Black Tunic,Tunics,7,0.0,0.0,0.0,1.1538809994817711
+50353,Aurelia Women Pink Kurta,Kurtas,35,0.6,0.08571428571428572,1.0,1.1133520001749275
+55814,SDL by Sweet Dreams Women Pink & Purple Printed Night Suit S11-3225,Night suits,2,0.2,0.5,1.0,1.1743760005629156
+7097,Wildcraft Unisex Blue & Grey Backpack,Backpacks,21,1.0,0.23809523809523808,1.0,1.1809979996542097
+36536,United Colors of Benetton Women Blue Sling Bag,Handbags,45,0.6,0.06666666666666667,0.5,1.1130369994134526
+9350,Puma Men Sport Pack of 3 White Black Socks,Socks,13,1.0,0.38461538461538464,1.0,1.2705049994110595
+32364,Q&Q Men Black Dial Analogue Watch Q708J405Y,Watches,61,1.0,0.08196721311475409,1.0,1.1377669998182682
+25865,American Tourister Unisex Blue Backpack,Backpacks,21,0.8,0.19047619047619047,1.0,1.1812049997388385
+17963,Puma Women Trinity Black Casual Shoes,Casual Shoes,79,0.4,0.02531645569620253,1.0,1.1727279998012818
+5358,Kipsta Calcetto 5 Sr White,Sports Shoes,76,0.6,0.039473684210526314,0.5,1.1957169999732287
+3141,Catwalk Women Angel Silver Flats,Heels,41,0.2,0.024390243902439025,1.0,1.124421999520564
+15233,ADIDAS Originals Men Samba Blue Casual Shoes,Casual Shoes,79,0.6,0.0379746835443038,1.0,1.106566000089515
+35806,Enroute Women Orange Flats,Heels,41,0.2,0.024390243902439025,0.2,1.0679120005079312
