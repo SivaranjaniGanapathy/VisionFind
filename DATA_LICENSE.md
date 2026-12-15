@@ -1,6 +1,31 @@
-# Dataset attribution and redistribution
+# Dataset Licence and Attribution
 
-Source: Fashion Product Images (Small), uploaded by Param Aggarwal on Kaggle.
-https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-small
+## Dataset Information
 
-This project uses a 1,000-product sample, derived descriptions, embeddings and indexes. The original dataset licence notice and underlying third-party photograph rights have not been independently verified. This document is attribution, not a grant of rights. Do not publish the dataset, photographs or derived catalogue artifacts until applicable permissions have been confirmed. Obtain the original dataset through its authorized source and retain any required notices. No new licence is asserted over third-party material.
+- **Dataset:** Fashion Product Images (Small)
+- **Uploader:** Param Aggarwal
+- **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-small)
+- **Declared Licence:** MIT
+- **Licence verification date:** December 15, 2026
+
+## Dataset Usage
+
+VisionFind uses a processed subset of 1,000 fashion products from the original dataset for multimodal retrieval, vector indexing, performance evaluation and AI-powered product recommendations.
+
+## Licence Terms
+
+The dataset is listed under the MIT licence on Kaggle. The MIT licence permits use, copying, modification and redistribution of covered material, subject to retaining the applicable original copyright and permission notices.
+
+[MIT Licence Terms](https://opensource.org/license/mit)
+
+Applicable original licence and copyright notices must be retained when redistributing the dataset.
+
+## Attribution and Disclaimer
+
+All original product images, brand names and trademarks belong to their respective rights holders.
+
+VisionFind is an educational and portfolio project and is not affiliated with or endorsed by the brands represented in the dataset.
+
+The dataset's declared MIT licence has been verified on Kaggle. Separate third-party image rights have not been independently verified.
+
+The original dataset is credited to its uploader, Param Aggarwal.
